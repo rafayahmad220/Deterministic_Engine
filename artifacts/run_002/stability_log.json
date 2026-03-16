@@ -1,0 +1,89 @@
+{
+  "n_trials": 10,
+  "removal_count_per_trial": 2,
+  "mean_ari": 0.752252666178572,
+  "std_ari": 0.2483848405104694,
+  "min_ari": 0.4840764331210191,
+  "trials": [
+    {
+      "trial": 0,
+      "removed_indices": [
+        0,
+        3
+      ],
+      "ari": 0.5392
+    },
+    {
+      "trial": 1,
+      "removed_indices": [
+        1,
+        9
+      ],
+      "ari": 0.5310973624226636
+    },
+    {
+      "trial": 2,
+      "removed_indices": [
+        13,
+        16
+      ],
+      "ari": 1.0
+    },
+    {
+      "trial": 3,
+      "removed_indices": [
+        8,
+        13
+      ],
+      "ari": 1.0
+    },
+    {
+      "trial": 4,
+      "removed_indices": [
+        2,
+        12
+      ],
+      "ari": 0.4840764331210191
+    },
+    {
+      "trial": 5,
+      "removed_indices": [
+        2,
+        11
+      ],
+      "ari": 0.4840764331210191
+    },
+    {
+      "trial": 6,
+      "removed_indices": [
+        10,
+        17
+      ],
+      "ari": 1.0
+    },
+    {
+      "trial": 7,
+      "removed_indices": [
+        2,
+        11
+      ],
+      "ari": 0.4840764331210191
+    },
+    {
+      "trial": 8,
+      "removed_indices": [
+        8,
+        15
+      ],
+      "ari": 1.0
+    },
+    {
+      "trial": 9,
+      "removed_indices": [
+        7,
+        16
+      ],
+      "ari": 1.0
+    }
+  ]
+}

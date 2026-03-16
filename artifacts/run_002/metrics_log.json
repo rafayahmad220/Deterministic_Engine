@@ -1,0 +1,12 @@
+{
+  "separation_score": 0.37522746919062766,
+  "stability_score": 0.752252666178572,
+  "semantic_pass": true,
+  "separation_pass": true,
+  "stability_pass": false,
+  "final_pass": false,
+  "margins": {
+    "separation_margin": 0.12522746919062766,
+    "stability_margin": -0.04774733382142804
+  }
+}

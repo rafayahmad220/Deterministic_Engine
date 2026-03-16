@@ -1,0 +1,23 @@
+{
+  "0": [
+    "vehicle",
+    "car",
+    "truck",
+    "bus",
+    "road"
+  ],
+  "1": [
+    "python",
+    "java",
+    "code",
+    "programming",
+    "software"
+  ],
+  "2": [
+    "fruit",
+    "banana",
+    "apple",
+    "mango",
+    "orange"
+  ]
+}

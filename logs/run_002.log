@@ -1,0 +1,10 @@
+2026-03-09 12:30:42,411 | INFO | Run ID: run_002
+2026-03-09 12:30:42,411 | INFO | Seed: 42
+2026-03-09 12:30:42,411 | INFO | K fixed: 3
+2026-03-09 12:30:42,411 | INFO | Separation Score: 0.37522746919062766
+2026-03-09 12:30:42,411 | INFO | Stability Score: 0.752252666178572
+2026-03-09 12:30:42,411 | INFO | Semantic Pass: True
+2026-03-09 12:30:42,412 | INFO | Separation Pass: True
+2026-03-09 12:30:42,412 | INFO | Stability Pass: False
+2026-03-09 12:30:42,412 | INFO | Final Gate Pass: False
+2026-03-09 12:30:42,412 | INFO | Margins: {'separation_margin': 0.12522746919062766, 'stability_margin': -0.04774733382142804}
